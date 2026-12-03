@@ -179,10 +179,3 @@ node .\SET2\n6-middleware\index.js
 
 ![N6 DELETE](SET2/n6-middleware/screenshots/DELETE.png)
 
-### Written Explanation
-
-See `SET2/n6-middleware/N6_answers.docx` for my explanation about middleware.
-
----
-
-## Conclusion
