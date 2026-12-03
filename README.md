@@ -165,7 +165,7 @@ node .\SET2\n6-middleware\index.js
 
 **GET – Student by ID**
 
-![N6 GET Student](SET2/n6-middleware/screenshots/GET_1.png)
+![N6 GET Student](SET2/n6-middleware/screenshots/GET1.png)
 
 **POST – Add Student**
 
@@ -178,4 +178,3 @@ node .\SET2\n6-middleware\index.js
 **DELETE – Remove Student**
 
 ![N6 DELETE](SET2/n6-middleware/screenshots/DELETE.png)
-
