@@ -1,50 +1,81 @@
-# ELEC 3 - Node.js Programming Activities
-
-**Name:** James Patrick Cabaluna  
-**Section:** IV-BSIT-C  
-**Course:** ELEC 3 - Node.js Programming
-
+# ELEC 3 - Node.js Programming
 ## Set 2 Activities
 
-| **Activity** | **Description** | **Folder** |
-|---|---|---|
-| N4 - Basic HTTP Server | Creates a basic web server using Node.js http module and handles different URL requests and responses. | [N4](https://github.com/JamesPatrick23/ELEC3-Nodejs-Cabaluna/tree/set-2/SET2/n4-server) |
-| N5 - REST-style API | Builds a REST-style API using HTTP methods (GET, POST, PUT, DELETE) and handles JSON data. | [N5](https://github.com/JamesPatrick23/ELEC3-Nodejs-Cabaluna/tree/set-2/SET2/n5-api) |
-| N6 - Middleware and API Testing | Implements custom middleware for request logging and JSON responses, and tests API endpoints. | [N6](https://github.com/JamesPatrick23/ELEC3-Nodejs-Cabaluna/tree/set-2/SET2/n6-middleware) |
+**Student Name:** James Patrick Cabaluna  
+**Section:** IV-BSIT-C  
+**Course:** ELEC 3 - Node.js Programming  
+**Academic Year:** 2026
 
-## How to Run
+---
 
-### N4
+## N4 - Basic HTTP Server
 
+### Description
+A basic HTTP server built using Node.js built-in HTTP module. It handles different URLs and displays web pages with the appropriate status codes and Content-Type headers.
+
+### Pages and Routes
+
+| URL | Description |
+|---|---|
+| `/` | Displays the Home Page with student name and section |
+| `/about` | Displays a short description about the student |
+| `/contact` | Displays contact information |
+| Other URLs | Displays a 404 Page Not Found message |
+
+### Technologies Used
+- Node.js
+- JavaScript
+- Built-in HTTP Module
+- Google Chrome
+
+### How to Run
 ```bash
-cd SET2/n4-server
 node server.js
 ```
 
-### N5
+**Server URL:** `http://localhost:8000`
 
+### Screenshots
+- Home Page
+- About Page
+- Contact Page
+- 404 Page Not Found
+
+---
+
+## N5 - REST-Style API
+
+### Description
+A simple REST-style API for managing student records using Node.js built-in HTTP module and an in-memory array. It supports creating, retrieving, updating, and deleting student records.
+
+### API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/students` | Retrieves all students |
+| GET | `/api/students/:id` | Retrieves a student by ID |
+| POST | `/api/students` | Adds a new student |
+| PUT | `/api/students/:id` | Updates an existing student |
+| DELETE | `/api/students/:id` | Deletes a student |
+
+### Technologies Used
+- Node.js
+- JavaScript
+- Built-in HTTP Module
+- Postman
+
+### How to Run
 ```bash
-cd SET2/n5-api
 node index.js
 ```
 
-### N6
+**Server URL:** `http://localhost:8001`
 
-```bash
-cd SET2/n6-middleware
-node index.js
-```
+### API Testing
+All API endpoints were tested using Postman, including successful requests and error handling for non-existing student IDs.
 
-## Screenshots
+---
 
-### N4 - Basic HTTP Server
+## Learning Outcomes
 
-*Screenshots of Home, About, Contact, and 404 pages will be added here.*
-
-### N5 - REST-style API
-
-*Screenshots of API requests and responses will be added here.*
-
-### N6 - Middleware and API Testing
-
-*Screenshots of successful API requests, responses, and terminal logger output will be added here.*
+Through these activities, I learned how to create a basic HTTP server, handle different URLs, build REST-style API endpoints, manage student records, and test API requests using Postman.
