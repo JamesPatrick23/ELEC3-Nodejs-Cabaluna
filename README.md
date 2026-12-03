@@ -9,7 +9,7 @@
 
 ## About This Repository
 
-This repository contains my Node.js Programming activities for ELEC 3. It demonstrates my understanding of Node.js fundamentals, file management, HTTP servers, REST APIs, and middleware implementation.
+This repository contains my Node.js activities for ELEC 3. It includes basic Node.js programs, HTTP servers, REST APIs, and middleware.
 
 ---
 
@@ -19,24 +19,22 @@ This repository contains my Node.js Programming activities for ELEC 3. It demons
 
 **Folder:** `SET2/n4-server/`
 
-This activity demonstrates how to create a basic HTTP server using Node.js and the built-in HTTP module.
+This activity uses Node.js to create a simple HTTP server.
 
 ### Features
-- Creates an HTTP server using the built-in `http` module.
+- Uses the built-in `http` module.
 - Runs on port 8000.
-- Displays a Home Page with the student's name and section.
-- Provides an About Page and Contact Page.
-- Returns a 404 Page Not Found response for invalid URLs.
-- Uses appropriate HTTP status codes and Content-Type headers.
+- Has Home, About, and Contact pages.
+- Shows a 404 page for invalid URLs.
 
 ### Available Routes
 
 | URL | Description |
 |---|---|
-| `/` | Displays the Home Page |
-| `/about` | Displays a short personal description |
-| `/contact` | Displays contact information |
-| Other URLs | Returns a 404 Page Not Found response |
+| `/` | Home Page |
+| `/about` | About Page |
+| `/contact` | Contact Page |
+| Other URLs | 404 Page |
 
 ### How to Run
 
@@ -60,7 +58,7 @@ node .\SET2\n4-server\server.js
 
 ![N4 Contact Page](SET2/n4-server/screenshots/contact.png)
 
-**Invalid URL – 404 Page**
+**Invalid URL**
 
 ![N4 Invalid URL](SET2/n4-server/screenshots/invalid.png)
 
@@ -70,25 +68,24 @@ node .\SET2\n4-server\server.js
 
 **Folder:** `SET2/n5-api/`
 
-This activity demonstrates how to create a REST-style API for managing student records using Node.js and the built-in HTTP module.
+This activity creates an API for adding, viewing, updating, and deleting student records.
 
 ### Features
-- Uses an in-memory array to store student records.
-- Starts with three sample student records.
-- Automatically generates an ID when adding a new student.
-- Supports GET, POST, PUT, and DELETE methods.
-- Returns JSON responses with appropriate HTTP status codes.
-- Handles invalid student IDs and endpoints.
+- Stores student records in an array.
+- Starts with three sample students.
+- Automatically assigns an ID to new students.
+- Supports GET, POST, PUT, and DELETE.
+- Returns JSON responses.
 
 ### Available Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
-| GET | `/api/students` | Retrieves all students |
-| GET | `/api/students/:id` | Retrieves a student by ID |
-| POST | `/api/students` | Adds a new student |
-| PUT | `/api/students/:id` | Updates an existing student |
-| DELETE | `/api/students/:id` | Deletes a student |
+| GET | `/api/students` | View all students |
+| GET | `/api/students/:id` | View one student |
+| POST | `/api/students` | Add a student |
+| PUT | `/api/students/:id` | Update a student |
+| DELETE | `/api/students/:id` | Delete a student |
 
 ### How to Run
 
@@ -126,32 +123,31 @@ node .\SET2\n5-api\index.js
 
 **Folder:** `SET2/n6-middleware/`
 
-This activity extends the N5 Students REST API by implementing custom middleware functions to process incoming HTTP requests before they reach the route handlers.
+This activity adds middleware to the N5 Students API.
 
 ### Features
-- Uses the N5 Students API as the starting project.
-- Implements a custom Logger Middleware.
-- Logs the HTTP method, requested URL, and date/time of every incoming request.
-- Implements a JSON Middleware that sets the Content-Type header to `application/json`.
-- Uses `next()` to continue middleware execution.
-- Tests API endpoints using Postman.
+- Uses the N5 API as a starting point.
+- Logs the request method, URL, and date/time.
+- Sets the response type to JSON.
+- Uses `next()` to continue to the next middleware.
+- Tests the API using Postman.
 
-### Middleware Implemented
+### Middleware
 
 | Middleware | Description |
 |---|---|
-| Logger Middleware | Logs the HTTP method, URL, and date/time in the terminal |
-| JSON Middleware | Sets the response Content-Type to `application/json` |
+| Logger Middleware | Displays request details in the terminal |
+| JSON Middleware | Sets the response type to JSON |
 
 ### Available Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
-| GET | `/api/students` | Retrieves all students |
-| GET | `/api/students/:id` | Retrieves a student by ID |
-| POST | `/api/students` | Adds a new student |
-| PUT | `/api/students/:id` | Updates an existing student |
-| DELETE | `/api/students/:id` | Deletes a student |
+| GET | `/api/students` | View all students |
+| GET | `/api/students/:id` | View one student |
+| POST | `/api/students` | Add a student |
+| PUT | `/api/students/:id` | Update a student |
+| DELETE | `/api/students/:id` | Delete a student |
 
 ### How to Run
 
@@ -185,10 +181,8 @@ node .\SET2\n6-middleware\index.js
 
 ### Written Explanation
 
-See `SET2/n6-middleware/N6_answers.docx` for the written explanation about middleware and its role in the request-response cycle.
+See `SET2/n6-middleware/N6_answers.docx` for my explanation about middleware.
 
 ---
 
 ## Conclusion
-
-Through these activities, I gained practical experience in creating HTTP servers, developing REST-style APIs, handling student records, and implementing middleware using Node.js. I also learned how to test API endpoints using Postman and organize my programming activities using Git and GitHub.
