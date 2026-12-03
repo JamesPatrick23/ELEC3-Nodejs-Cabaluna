@@ -1,0 +1,10 @@
+# N6 – Middleware Explanation
+
+**Name:** James Patrick Cabaluna  
+**Section:** IV-BSIT-C  
+**Activity:** N6 – Middleware and API Testing  
+**Date:** December 3, 2026
+
+## Explanation
+
+Middleware is a function that runs between receiving an HTTP request and sending a response to the client. It is used to perform specific tasks before the request reaches the main route handler. In my N6 activity, I created a custom Logger Middleware that records the HTTP method, requested URL, and date and time of every incoming request. This helps monitor the requests received by the server. I also created a JSON Middleware that sets the Content-Type header to application/json for API responses. Each middleware calls the next() function to allow the request to continue to the next middleware or route handler. After the middleware functions finish their tasks, the request reaches the appropriate route handler, which processes the request and sends the response back to the client.
